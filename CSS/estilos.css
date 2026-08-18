@@ -1,0 +1,17 @@
+/* Color para los titulos */
+h1 {color: #cf22bb;}
+h2 {color: #506e70;}
+
+/* Color para los párrafos */
+p {color: rgb(64, 25, 72); font-size: 18px;}
+
+/* Color para em y strong */
+em {color: #3d113d;}
+strong {color: #c4b2ce;}
+
+/* Color para listas ordenadas */
+ol, ul {color: #2A9D8F;}
+
+/* Color especial para id*/
+#especial {color: #9B5DE5;}
+
